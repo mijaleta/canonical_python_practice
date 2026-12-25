@@ -15,3 +15,4 @@ def count_a(word):
 
 # then the following outputs the above
 print("There are", count_a("banana"), "a", "in the word banana" )
+
