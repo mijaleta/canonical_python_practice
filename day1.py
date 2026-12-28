@@ -115,3 +115,14 @@ def only_big(numbers):
     return result
 
 print(only_big([5,12,8,20]))
+
+# the function that makes every word in a list small letter
+
+def lower_all(words):
+    smallWords = []
+    for word in words:
+        
+        smallWords.append(word.lower())
+    return smallWords
+
+print(lower_all(["Sara","ABEL"]))
