@@ -73,3 +73,9 @@ total = 0
 for i in range(1,3):
     total += 1
 print(i)
+
+# adding the numbers from the 1-10 togethere
+total = 0
+for i in range(1, 11):
+    total += i
+print(total)
