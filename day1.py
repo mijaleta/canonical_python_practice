@@ -16,3 +16,7 @@ def count_a(word):
 # then the following outputs the above
 print("There are", count_a("banana"), "a", "in the word banana" )
 
+# the following is the basic python practice for the coding interview
+
+city = "Addis Ababa"
+print(city)
