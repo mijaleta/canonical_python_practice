@@ -90,3 +90,12 @@ total = 0
 for n in numbers:
     total += n
 print(total)
+
+# the function that add all the elements of an array
+
+def add_all(numbers):
+    total = 0
+    for number in numbers:
+        total += number
+    return total
+print(add_all([4,7,10]))
