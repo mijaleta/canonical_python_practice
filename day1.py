@@ -126,3 +126,34 @@ def lower_all(words):
     return smallWords
 
 print(lower_all(["Sara","ABEL"]))
+
+
+# the dictionaries
+counts = {"a": 1}
+counts["a"] += 1
+counts["b"] =  1
+print(counts)
+
+# check wether the key in the dictionar
+
+nama = {
+    "harka":2,
+    "ija":1,
+    2:2
+}
+print("eegee" in nama)
+print(nama["harka"] in nama)
+
+# listing letters and their number form the string 
+# or simply changin the strign to dictionaries
+
+
+def count_letters(word):
+    counts = {}
+    for letter in word:
+        if letter in counts:
+            counts[letter] += 1
+        else:
+            counts[letter] = 1
+    return counts
+print(count_letters("aab"))
