@@ -46,3 +46,12 @@ elif temp >= 20:
 else:
     print("the wethere is cold")
 
+# the following is for the mark grading
+
+mark = 85
+if mark >= 90:
+    print("A")
+elif mark >= 80:
+    print("B")
+else:
+    print("something else")
