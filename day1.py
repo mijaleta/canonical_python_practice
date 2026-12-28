@@ -35,3 +35,14 @@ if score >= 50:
     print("pass")
 else:
     print("fail")
+
+# step 3
+# wether metrics
+temp = 25
+if temp >= 30:
+    print("the wethere is hot")
+elif temp >= 20:
+    print("the wether is warm")
+else:
+    print("the wethere is cold")
+
