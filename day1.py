@@ -79,3 +79,14 @@ total = 0
 for i in range(1, 11):
     total += i
 print(total)
+
+numbers = [4,7,10]
+print(numbers[0])
+# printing the summation using the normal 
+# for loop instead of the for range
+
+numbers = [1,2,3,4,5,6,7,8,9,10]
+total = 0
+for n in numbers:
+    total += n
+print(total)
