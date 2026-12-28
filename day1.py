@@ -54,4 +54,22 @@ if mark >= 90:
 elif mark >= 80:
     print("B")
 else:
-    print("something else")
+    print("C")
+
+# printing the above
+for i in range(3):
+    print(i)
+
+for i in range(6):
+    if i == 0:
+        continue
+    print(i)
+
+for i in range(1,6):
+    print(i)
+
+# adding up i the loop
+total = 0
+for i in range(1,3):
+    total += 1
+print(i)
