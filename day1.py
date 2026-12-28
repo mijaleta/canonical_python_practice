@@ -99,3 +99,19 @@ def add_all(numbers):
         total += number
     return total
 print(add_all([4,7,10]))
+
+# using the append in the list
+result = []
+result.append(4)
+print(result)
+
+# from the given array printing the array having the member greater than 10
+
+def only_big(numbers):
+    result = []
+    for number in numbers:
+        if number > 10:
+            result.append(number)
+    return result
+
+print(only_big([5,12,8,20]))
