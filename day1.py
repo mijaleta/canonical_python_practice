@@ -20,3 +20,18 @@ print("There are", count_a("banana"), "a", "in the word banana" )
 
 city = "Addis Ababa"
 print(city)
+
+# step 2
+age = 20
+if age >= 18:
+    print("adult")
+else:
+    print("child")
+
+# step 2
+# pass or fail
+score = 70
+if score >= 50:
+    print("pass")
+else:
+    print("fail")
