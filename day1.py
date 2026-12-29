@@ -265,7 +265,16 @@ return
 
 """
 
+# count 
 
+# def count_letter1(word):
+#     counts = {}
+#     for letter in word:
+#         if letter in counts:
+#             counts[letter] += 1
+#         else:
+#             counts[letter] = 1
+    
         
 
 
@@ -281,3 +290,14 @@ def first_unique(word):
 print(first_unique("leetcode"))   # 0
 print(first_unique("loveleet"))   # 1
 print(first_unique("aabb"))       # -1
+
+
+def first_unque1(word):
+    counts = count_letters(word)
+    for k, v in enumerate(word):
+        if counts[v] == 1:
+            return k
+    return -1
+
+print(first_unque1("loveleet"))   # 1
+print(first_unque1("aabb"))       # -1
