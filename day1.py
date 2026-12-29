@@ -198,3 +198,48 @@ print(enumerateFucntionReturn("miretu"))
       
 
 
+
+#  the following is just the practice for the abvoe 
+#  for the nomrla loop 
+def normalLoopP(word):
+    result = []
+
+    for letter in word:
+        result += letter
+    return result
+print(normalLoopP("miiretu"))
+
+# the followign is using teh enumearte 
+# which is used for retuurning the key and vlaue
+
+def enumerateFunction1(word):
+    result = []
+    for k,v in enumerate(word):
+        result.append((k,v))
+    return result
+    
+print(enumerateFunction1("miretu"))
+
+# if return stop the loop 
+
+def first_big(numbers):
+    for n in numbers:
+        if n > 10:
+            return n
+    return -1
+print(first_big([1,3,11,3]))
+print(first_big([1,3,3]))
+
+# find postion of first letter that match postion of first letter
+"""
+iterate on the word 
+compare each letter with the target 
+then if you got it then returnthe index so i think 
+i have to use the key value pair 
+"""
+def find_letter(word, target):
+    for k, v in enumerate(word):
+        if v == target:
+            return k
+    return -1
+print(find_letter("banana", "n"))
