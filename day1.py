@@ -243,3 +243,41 @@ def find_letter(word, target):
             return k
     return -1
 print(find_letter("banana", "n"))
+
+
+# here what the count letter is doing 
+# it is doing the following chaing the word to the
+# key vlaue pai
+""" write the finction 
+2. make the where to save
+then make in the form of the key to value i
+here key is letter and value is number of the letter
+then i want to return the dictioniere from the string 
+
+so how to do this one it can be done inside the above 
+
+how 
+
+first iterate on the word 
+add each letter to the dictionry 
+return 
+
+
+"""
+
+
+        
+
+
+
+
+def first_unique(word):
+    counts = count_letters(word)       # new line
+    for k, v in enumerate(word):
+        if counts[v] == 1:             # changed line
+            return k
+    return -1
+
+print(first_unique("leetcode"))   # 0
+print(first_unique("loveleet"))   # 1
+print(first_unique("aabb"))       # -1
