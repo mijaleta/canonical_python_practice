@@ -157,3 +157,44 @@ def count_letters(word):
             counts[letter] = 1
     return counts
 print(count_letters("aab"))
+
+
+
+
+"""
+normal loop only brings the vlaue
+enumarte the idnex and the value
+
+"""
+
+"""
+how to write the fucntion
+name onlyListValue
+param word
+
+"""
+def onlyListValue(word):
+    result = []
+    for letter in word:
+        result += letter
+    return result
+print(onlyListValue("miretu"))
+
+# the followign is for the enumerate
+def enumarateFucntion(word):
+    for k,v in enumerate(word):
+        print(k,v)
+
+enumarateFucntion("miretu")
+
+# what if i want in the from of the return 
+
+def enumerateFucntionReturn(word):
+    result = []
+    for k, v in enumerate(word):
+        result.append((k,v))
+    return result
+print(enumerateFucntionReturn("miretu"))
+      
+
+
