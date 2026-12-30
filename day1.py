@@ -496,6 +496,38 @@ def unique_sorted(words):
     result = set()
     for word in words:
         result.add(word)
-    return result
+    return sorted(result)
 print(unique_sorted(["sara", "abel", "sara"]))
 
+"""
+the function that print the active and exitign email 
+
+
+
+"""
+
+
+"""
+the one lowers the string 
+
+"""
+
+users = [
+    {"email": "Sara@x.com", "active": True},
+    {"email": "abel@x.com", "active": True},
+    {"email": "sara@x.com", "active": True},
+    {"email": "", "active": True},
+    {"email": "john@x.com", "active": False},
+    {"active": True},
+]
+def active_emails(users):
+    result = set()
+    for user in users:
+        if user["active"]:
+            if user.get("email"):
+                result.add(user["email"].lower())
+            
+    return sorted(result)
+
+print(active_emails(users))
+            
