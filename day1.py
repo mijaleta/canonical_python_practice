@@ -301,3 +301,80 @@ def first_unque1(word):
 
 print(first_unque1("loveleet"))   # 1
 print(first_unque1("aabb"))       # -1
+
+
+# count letters 
+"""
+the following is the one is for counting how 
+much each letter in the given workd in 
+key and vlaue pair it m eans it return the dictionries
+
+
+"""
+def count_letter4(word):
+    result = {}
+    for letter in word:
+        if letter in result:
+            result[letter] += 1
+        else:
+            result[letter] = 1
+    return result
+print(count_letter4("miretu"))
+
+"""
+the other one is enumrate is help us to get the key and vlaue index and vlaue from the array 
+or the string so i can do inside the follloing 
+
+
+"""
+def exampleOfEnumerate(word):
+    for i , v in enumerate(word):
+        return i, v
+
+print(exampleOfEnumerate("taku"))
+
+def exampleOfEnumerate1(word):
+    for i , v in enumerate(word):
+        print(i,v)
+
+exampleOfEnumerate1("taku")
+
+"""
+the other one is positition of first uniques letter 
+
+using the ductionrie and string 
+
+
+
+result  letter eg 0.
+there is  a word then i change the word to the dictionries i see 
+the first letter having the count of 1 
+
+enumerate the strign 
+then compare each with or the first one 
+for i,v in enumrate(word)
+   if dict1[v] == 1
+   return ot
+
+
+"""
+def countletterm(word):
+    result = {}
+    for letter in word:
+        if letter in result:
+            result[letter] += 1
+        else:
+             result[letter]  = 1
+    return result
+
+def uniqueLetter(word):
+    dict1 = countletterm(word)
+    for i, v in enumerate(word):
+        if dict1[v] == 1:
+            return i
+    return -1
+print(uniqueLetter("aab"))
+
+
+
+
