@@ -477,4 +477,25 @@ def get_emails(people):
 print(get_emails(people))
 
 
+# remove the dupice word from teh given list 
+
+"""
+
+the following is how to do it 
+input the array of the word
+ouput  array of the removed duplciate words
+ result = set()
+for word in words:
+result += result.add(word)
+
+retun resu;
+
+"""
+
+def unique_sorted(words):
+    result = set()
+    for word in words:
+        result.add(word)
+    return result
+print(unique_sorted(["sara", "abel", "sara"]))
 
