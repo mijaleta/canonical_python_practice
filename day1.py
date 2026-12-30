@@ -377,6 +377,104 @@ print(uniqueLetter("aab"))
 
 
 """
-the following is 
+chekc insdie the word if it has the letter repetition 
+to do this one what i have to do 
+i have to change the word into dictionriey then after that one what 
+if there is count is one for any of the letter then 
+
+to check how much 
+if the repetioon or the word[]
 """
+def countLetterForrep(word):
+    result = {}
+    for letter in word:
+        if letter in result:
+            result[letter] += 1
+        else:
+            result[letter] = 1
+    return result
+print(countLetterForrep('for'))
+
+def repetitionCHecker(word):
+    dicttionaryHolder = countLetterForrep(word)
+    for letter in word:
+        if dicttionaryHolder[letter] >= 2:
+            return True
+    return False
+
+print(repetitionCHecker("aab"))
+
+
+"""
+the folllowignis the list of the dictionries
+
+
+"""
+users =[
+   { "name":"miretu", "age":27},
+   {"name":"taku", "age":30}
+]
+
+# so jsut to print the name of those users
+for user in users:
+    print(user["name"])
+
+"""
+the adult name it means the age is greater than 18
+
+inserted is list of the users and output user greater than 18 of age 
+so how to do this one 
+
+itearte on the users 
+result = []
+if user[""age] >= 18:
+resutl.append(user[name"])
+
+"""
+
+users =[
+   { "name":"miretu", "age":27},
+   {"name":"taku", "age":30}
+]
+def adult_names(users):
+    result = []
+    for user in users:
+        if user["age"] >= 18:
+            result.append(user["name"])
+    return result
+print(adult_names(users))
+
+
+"""
+the next challenge is to get the email of the people
+input people output the email 
+
+if the member of the people do not have  emial or empty skip it
+and for those having just print
+
+get_emails
+
+for person in people:
+ if person["email"]:
+ resutl.append(email)
+
+
+"""
+
+people = [
+    {"name": "Sara", "email": "sara@x.com"},
+    {"name": "Abel", "email": ""},
+    {"name": "John"},
+]
+
+
+def get_emails(people):
+    result  = []
+    for person in people:
+        if person.get("email"):
+            result.append(person["email"])
+    return result
+print(get_emails(people))
+
+
 
