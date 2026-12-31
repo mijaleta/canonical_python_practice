@@ -31,3 +31,21 @@ def first_long(words, size):
     return ""
 
 print(first_long(["hi", "cat", "house"], 3))  
+
+# d
+
+
+def count_active(users):
+    """Return how many users are active."""
+    for user in users:
+        total = 0
+        if user["active"]:
+            total += 1
+    return total
+
+people = [
+    {"name": "Sara", "active": True},
+    {"name": "Abel", "active": True},
+    {"name": "John", "active": False},
+]
+print(count_active(people))   # should print 2
