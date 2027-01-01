@@ -229,4 +229,177 @@ team.add("sara")
 team.add("Abel")
 print(team.members)
 print(team.size())
-    
+
+"""
+making the error yourself
+
+"""
+
+def set_age(age):
+    if age < 0:
+        raise ValueError("the age cannot be negative")
+    return age
+
+try:
+    print(set_age(33))
+except ValueError as e :
+    print(e)
+
+def withdraw(balance, amount):
+
+    if amount > balance:
+        raise ValueError("not enough money")
+    return  balance-amount
+
+print(withdraw(100, 30))    # 70
+
+try:
+    print(withdraw(100,500))
+except ValueError as e:
+    print(e)
+def test_normal():
+    assert withdraw(100,30) == 70
+test_normal()
+
+
+"""
+the following is for testing 
+perice time
+
+amount = amount - amount * percent
+"""
+def discount(price , percent):
+    price = price - price * (percent/100)
+    return  price
+print(discount(100,50))
+
+
+
+def test_ten_percent():
+    assert discount(100, 10) == 90
+
+def test_half_price():
+    assert discount(200, 50) == 100
+
+def test_no_discount():
+    assert discount(50, 0) == 50
+
+    """
+SPLIT AND JOIN IN PYTHON 
+here is the difference of split and join in python 
+split to change the text into list of words
+join to change the list of words back to text 
+
+
+
+    """
+
+name = "my name is miretu jaleta"
+print(name.split())
+# the join is used to change the list to the text 
+
+aboutMiretu  = ["miretu is located ", "in Addis Ababa"]
+print(",".join(aboutMiretu))
+
+"""wah
+count of words in text it is 
+input text 
+output dictionry with how many each words appear 
+so i have written the fucntion name then ihave written the reusl varibale 
+then what i have to do the text now i have to change it to the list 
+then i have chnaged to list 
+if there is word insid ethe dictioary then add one if not 
+just add as key and vlaue
+
+
+
+"""
+def count_words(text):
+    word_to_list = text.lower().split()
+    result = {}
+    for word in word_to_list:
+        if word in result:
+            result[word] += 1
+        else:
+            result[word] = 1
+    return result
+print(count_words("my name is MY miretu"))
+
+
+
+
+
+
+def test_count_words():
+    assert count_words("the cat and The dog") == {"the": 2, "cat": 1, "and": 1, "dog": 1}
+
+def test_count_words_empty():
+    assert count_words("") == {}
+
+"""
+
+fidning the biggest number
+name the function  the functiin name us biggest and it takes the array what next
+variable or to be hold the biggest 
+
+lets say biggest looped on the array 
+then compare eith the initial and if the current one is greater than 
+the initial replace the initial with the curren tbeing looped
+
+
+
+
+"""
+
+def biggest(numbers):
+    biggest = 0
+    for n in numbers:
+        if n > biggest:
+            biggest = n
+    return biggest
+print(biggest([2,4,99,3]))
+
+print(max([233,41,1]))
+""""
+the one am going to do is the longest word
+longest word in the text  i have written the function name and 
+parameter is text what next then change the text to list 
+text is changed to list of words
+then what  length of each word use len and then change to the dictionare
+
+input == text 
+
+output == longest word 
+
+so now i have to see length of each word and then in th fom of the diction
+find lengt
+in middle i have to put word to length  in the form of dictioniers
+
+the thigns hsoul be returned is the word itself
+i think it should be enumarte 
+"""
+def longest_word(text):
+    list_of_words = text.split()
+    longestword = ""
+    for word in list_of_words:
+        if len(word) > len(longestword):
+            longestword = word
+
+    return longestword
+
+print(longest_word("my name is miretu jaleta"))
+
+
+
+
+
+
+
+def test_longest_word():
+    assert longest_word("I love programming today") == "programming"
+
+def test_longest_word_tie():
+    assert longest_word("cat dog") == "cat"
+
+def test_longest_word_empty():
+    assert longest_word("") == ""
