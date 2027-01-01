@@ -62,3 +62,171 @@ data = json.loads(text)
 data["people"] += 1
 print(data["people"])
 
+
+"""
+
+many users form the server
+"""
+
+
+"""
+LOOP thriugh each user and print the name 
+
+so here inside the above 
+
+first change the text to the dictioniers 
+change to the dictionry 
+
+then no wthe reuslt is the list of dictionry 
+got each object now 
+
+"""
+
+import json 
+text = '[{"name": "Sara", "age": 25}, {"name": "Abel", "age": 17}]'
+users = json.loads(text)
+
+for user in users:
+    print(user["name"])
+
+"""
+JUST PUTTING THE ABOVE ISNDE THE FUNCTION 
+bring the text 
+created the fucntion then what  change the text to the dictionries 
+noe becom array of object
+now i got one user
+compare the age whose 18 or older 
+
+
+result list 
+"""
+import json
+text = '[{"name": "Sara", "age": 25}, {"name": "Abel", "age": 17}]'
+ 
+def adult_names_from_json(text):
+    result = []
+    users = json.loads(text)
+    for user in users:
+        if user["age"] >= 18:
+            result.append(user["name"])
+    return result
+print(adult_names_from_json(text))
+
+
+
+try:
+    number = int("33")
+    print(number)
+except ValueError:
+    print("not a number")
+
+
+import json
+
+def safe_load(text):
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        return None
+
+print(safe_load('{"name":"miretu"}'))
+print(safe_load('{"name":"shagge"'))
+"""
+class in python 
+
+"""
+
+
+class User():
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+user1 = User("Miretu", 27)
+print(user1.name)
+
+"""
+I am going to write the car that keeps brand and year
+
+print brand and year 
+
+to be done 
+
+writ the class
+class writingis finished
+
+object 
+"""
+
+
+class Car:
+    def __init__(self, brand, year):
+        self.brand =  brand
+        self.year = year
+
+
+car1 = Car("Toyota", 2020)
+
+print(car1.brand, car1.year)
+
+class User2:
+    def __init__(self,name, age):
+        self.name = name
+        self.age = age
+    def is_adult(self):
+        return self.age >= 18
+sara = User2("Sara", 8)
+print(sara.is_adult())
+
+
+"""
+
+to check oldness of the car year
+
+
+create the class 
+"""
+
+
+class CarOldness:
+    def __init__(self, name, year):
+        self.name = name 
+        self.year = year
+    def is_old(self):
+        return self.year < 2010
+car1 = CarOldness("Toyota", 2020)
+car2 = CarOldness("Lada", 20)
+print(car1.is_old())
+print(car2.is_old())
+
+
+"""
+the folllowingis changing the vlaue of the object
+
+"""
+class Counter:
+    def __init__(self):
+        self.total = 0 
+    def add(self):
+        self.total +=1
+
+c = Counter()
+c.add()
+c.add()
+print(c.total)
+
+"""
+the team that add the name 
+"""
+class Team:
+    def __init__(self):
+        self.members = []
+    def add(self, name):
+        self.members.append(name)
+    def size(self):
+        return len(self.members)
+team = Team()
+team.add("sara")
+team.add("Abel")
+print(team.members)
+print(team.size())
+    
